@@ -1,64 +1,54 @@
 <div align="center">
 
-<img src="./banner.png" alt="مشاريع متدربي خِبرة" width="100%">
+<img src="./banner.png" alt="Khibra Trainees Projects" width="100%">
 
 </div>
 
-<div dir="rtl">
+## Khibra Trainees Projects
 
-## مشاريع متدربي خِبرة
+This organization hosts the projects built by trainees of **Khibra Center for Training and Digital Knowledge Development** during their programs. Each project has its own repository, owned by its trainee or team, with the code, documentation, and instructions to run it.
 
-هنا تُنشر المشاريع التي يبنيها متدربو **مركز خبرة للتدريب وتطوير المعرفة الرقمية** خلال برامجهم. لكل مشروع مستودع مستقل باسم صاحبه أو فريقه، فيه الكود والتوثيق وطريقة التشغيل.
+> Experience is built one project at a time, one experiment at a time.
 
-> الخِبرة تُبنى مشروعاً بعد مشروع، وتجربة بعد تجربة.
+### Programs
 
-### البرامج
-
-| البرنامج | المسار |
+| Program | Track |
 |---|---|
-| أساسيات تطوير الويب والواجهات الأمامية | HTML وCSS وJavaScript، حتى نشر مشروع كامل |
-| مطوّر الويب في عصر الذكاء الاصطناعي | بناء تطبيقات ويب بمساعدة أدوات الذكاء الاصطناعي، مع مراجعة الجودة والأمان |
-| ورشة هندسة البرمجيات بالذكاء الاصطناعي | من المتطلب إلى الدمج على مشروع حقيقي |
-| التدريب الميداني | مشاريع تطبيقية مع جهات العمل |
+| Web Development Fundamentals | HTML, CSS, and JavaScript, through to deploying a complete project |
+| Web Developer in the Age of AI | Building web applications with AI tools, with quality and security review |
+| AI-Assisted Software Engineering Workshop | From requirement to merge on a real project |
+| Field Training | Applied projects with partner organizations |
 
-### المشاريع
+### Projects
 
-تُضاف المشاريع هنا عند نشرها.
+Projects are listed here as they are published.
 
-| المشروع | البرنامج | الدفعة | الفريق |
+| Project | Program | Cohort | Team |
 |---|---|---|---|
 | — | — | — | — |
 
-### تسمية المستودعات
-
-</div>
+### Repository naming
 
 ```
-<البرنامج>-<السنة>-<اسم-المشروع>
+<program>-<year>-<project-name>
 ```
 
-<div dir="rtl">
-
-| الرمز | البرنامج |
+| Prefix | Program |
 |---|---|
-| `web` | أساسيات تطوير الويب |
-| `ai-web` | مطوّر الويب في عصر الذكاء الاصطناعي |
-| `se-ai` | ورشة هندسة البرمجيات بالذكاء الاصطناعي |
-| `field` | التدريب الميداني |
+| `web` | Web Development Fundamentals |
+| `ai-web` | Web Developer in the Age of AI |
+| `se-ai` | AI-Assisted Software Engineering Workshop |
+| `field` | Field Training |
 
-مثال: `ai-web-2026-volunteer-app`
+Example: `ai-web-2026-volunteer-app`
 
-### للمتدربين
+### For trainees
 
-قبل أن تنشر مشروعك، اقرأ [دليل المساهمة](https://github.com/khibra-trainees-projects/.github/blob/main/CONTRIBUTING.md).
-
-</div>
+Before publishing your project, read the [contribution guide](https://github.com/khibra-trainees-projects/.github/blob/main/CONTRIBUTING.md).
 
 ---
 
 <div align="center">
-
-**Khibra Trainees Projects** — projects built by trainees of Khibra Center for Training and Digital Knowledge Development.
 
 [khibra.center](https://khibra.center) · mail@khibra.center
 

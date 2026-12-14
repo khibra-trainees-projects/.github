@@ -1,14 +1,14 @@
 ---
-name: مهمة (Task)
-about: ميزة أو مهمة جديدة في المشروع
+name: Task
+about: A new feature or task for the project
 labels: enhancement
 ---
 
-## المهمة
+## Task
 
-## لماذا؟
+## Why?
 
-## معايير الإنجاز
+## Done when
 
 - [ ]
 - [ ]

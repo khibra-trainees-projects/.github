@@ -1,21 +1,21 @@
 ---
-name: مشكلة (Bug)
-about: شيء لا يعمل كما يجب
+name: Bug
+about: Something is not working as expected
 labels: bug
 ---
 
-## ماذا حدث؟
+## What happened?
 
-## ماذا كان المتوقع؟
+## What did you expect?
 
-## خطوات تكرار المشكلة
+## Steps to reproduce
 
 1.
 2.
 3.
 
-## لقطة شاشة أو رسالة الخطأ
+## Screenshot or error message
 
-## البيئة
+## Environment
 
-- المتصفح أو النظام:
+- Browser or OS:

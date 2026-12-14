@@ -1,16 +1,16 @@
-## ماذا يغيّر هذا الطلب؟
+## What does this change?
 
-<!-- سطر أو سطران عن التغيير والمهمة المرتبطة به (مثل: Closes #12) -->
+<!-- One or two lines about the change and the related task (e.g. Closes #12) -->
 
-## كيف تحققت منه؟
+## How did you verify it?
 
-- [ ] شغّلت المشروع محلياً وجرّبت التغيير
-- [ ] الاختبارات تعمل (إن وُجدت)
-- [ ] أرفقت لقطة شاشة للتغييرات في الواجهة
+- [ ] I ran the project locally and tested the change
+- [ ] The tests pass (if any)
+- [ ] I attached a screenshot for UI changes
 
-## قائمة المراجعة
+## Checklist
 
-- [ ] أفهم كل سطر في هذا الطلب وأستطيع شرحه
-- [ ] لا كلمات مرور ولا مفاتيح ولا ملف `.env`
-- [ ] حدّثت README إن تغيّرت طريقة التشغيل
-- [ ] استخدمت الذكاء الاصطناعي في هذا التغيير: نعم / لا
+- [ ] I understand every line in this pull request and can explain it
+- [ ] No passwords, keys, or `.env` file
+- [ ] I updated the README if the setup steps changed
+- [ ] AI tools were used for this change: yes / no
